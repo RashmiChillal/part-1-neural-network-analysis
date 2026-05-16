@@ -1,0 +1,4 @@
+Experiment,Hidden Layers,Learning Rate,Batch Size,Epochs,Activation,Train Accuracy,Test Accuracy
+Exp 1,"(16,)",0.001,32,100,relu,0.9919,0.98
+Exp 2,"(32, 16)",0.005,16,150,tanh,1.0,0.98
+Exp 3,"(64, 32)",0.0005,64,200,relu,1.0,0.97
